@@ -1,0 +1,95 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "admin": 23,
+        "total": 72,
+        "user": 49
+      },
+      "case": "method_inventory_counts",
+      "expected": {
+        "admin": 23,
+        "total": 72,
+        "user": 49
+      },
+      "pass": true
+    },
+    {
+      "actual": [
+        "rpcUNKNOWN_COMMAND",
+        "rpcUNKNOWN_COMMAND"
+      ],
+      "case": "unknown_methods",
+      "expected": [
+        "rpcUNKNOWN_COMMAND",
+        "rpcUNKNOWN_COMMAND"
+      ],
+      "pass": true
+    },
+    {
+      "actual": "rpcCOMMAND_MISSING",
+      "case": "missing_command",
+      "expected": "rpcCOMMAND_MISSING",
+      "pass": true
+    },
+    {
+      "actual": [
+        "rpcNO_PERMISSION",
+        "rpcNO_PERMISSION",
+        "ok"
+      ],
+      "case": "unauthenticated_admin_calls",
+      "expected": [
+        "rpcNO_PERMISSION",
+        "rpcNO_PERMISSION",
+        "ok"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "ok",
+        "ok"
+      ],
+      "case": "public_method_dispatch",
+      "expected": [
+        "ok",
+        "ok"
+      ],
+      "pass": true
+    },
+    {
+      "actual": "rpcINVALID_PARAMS:missing:account",
+      "case": "missing_required_parameters",
+      "expected": "rpcINVALID_PARAMS:missing:account",
+      "pass": true
+    },
+    {
+      "actual": [
+        "rpcINVALID_PARAMS:type:account",
+        "ok"
+      ],
+      "case": "malformed_parameter_types",
+      "expected": [
+        "rpcINVALID_PARAMS:type:account",
+        "ok"
+      ],
+      "pass": true
+    },
+    {
+      "actual": {
+        "rpcINVALID_PARAMS": 31,
+        "rpcNO_PERMISSION": 6,
+        "rpcUNKNOWN_COMMAND": 32
+      },
+      "case": "error_code_taxonomy",
+      "expected": {
+        "rpcINVALID_PARAMS": 31,
+        "rpcNO_PERMISSION": 6,
+        "rpcUNKNOWN_COMMAND": 32
+      },
+      "pass": true
+    }
+  ],
+  "overall_pass": true
+}
